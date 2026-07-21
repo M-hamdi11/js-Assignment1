@@ -1,0 +1,27 @@
+1-  forEach is an array method that executes a callback for every element. It cannot use break, continue, or await effectively.
+for...of is a loop that iterates over iterable objects and supports break, continue, and await.
+ Use forEach for simple iteration and for...of when you need more control over the loop.
+-----------------------------------------------
+ 2-  Hoisting is JavaScript's behavior of moving declarations to the top of their scope before execution.
+    var is hoisted and initialized with undefined.
+    console.log(x); // undefined
+     var x = 10;
+    let and const are hoisted but are not initialized immediately.
+
+The Temporal Dead Zone (TDZ) is the period between entering the scope and the variable declaration. Accessing a let or const variable during this time causes a ReferenceError.
+
+console.log(y); // ReferenceError
+let y = 20;
+-----------------------------------------------
+3-   == (Loose Equality) compares values after type coercion.
+     === (Strict Equality) compares both value and data type without type conversion.
+-----------------------------------------------
+4-  try...catch is used to handle errors without crashing the program.
+Code that may throw an error is placed inside the try block.
+If an error occurs, execution moves to the catch block.
+
+In asynchronous code with async/await, try...catch is important because it catches errors from API requests or asynchronous operations.
+-----------------------------------------------
+5- Type Conversion (Explicit Conversion): The programmer intentionally changes a value from one type to another.
+
+   Type Coercion (Implicit Conversion): JavaScript automatically converts data types during operations.
